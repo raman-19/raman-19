@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=raman" alt="raman" /></a> </p>
 
-- 🔭 I’m currently working on [Mental Wellness Journal](https://github.com/raman-19)
+- 🔭 I’m currently working on E-commerce backend(https://github.com/raman-19)
 
 - 🌱 I’m currently learning **next.js and Data Analytics**
 
