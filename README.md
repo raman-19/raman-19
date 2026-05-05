@@ -66,6 +66,6 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=raman-19&show_icons=true&locale=en&layout=compact" alt="raman-19" /></p>
 
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=raman&show_icons=true&locale=en" alt="raman" /></p>
+<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=raman&show_icons=true&locale=en" alt="raman" /></p> -->
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=raman&" alt="raman" /></p>
+<!-- <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=raman&" alt="raman" /></p> -->
